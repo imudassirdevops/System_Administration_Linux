@@ -1,4 +1,4 @@
-## Task 3: Nginx Installation and Verification
+## Nginx Installation and Verification
 
 ### 1. Installation Verification
 
